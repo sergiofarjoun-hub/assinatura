@@ -1,0 +1,24 @@
+{
+  "_aviso": "DADOS FICTICIOS, somente para testar o layout.",
+  "nome": "Maria",
+  "seguradora": "VUMI",
+  "inicio_apolice": "03/02/2026",
+  "data_vencimento": "03/02/2027",
+  "dias": 30,
+  "qtd_pessoas": 4,
+  "limite_anual": 1000000,
+  "franquia": 500,
+  "franquia_isenta_hospitais": ["Samaritano", "Einstein"],
+  "prazo_preautorizacao": "48 horas",
+  "prazo_reembolso": "90 dias",
+  "telemedicina": "Incluída",
+  "telefone_emergencia": "+1 (305) 555-0100",
+  "retro": {
+    "apresentado": 3480,
+    "qtd_pedidos": 6,
+    "devolvido": 2915,
+    "pct_devolvido": 84,
+    "em_analise": 565,
+    "atendimentos": 7
+  }
+}

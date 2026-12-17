@@ -1,0 +1,21 @@
+{
+  "_leia": "Mapeamento das colunas da aba 'SAUDE - ATIVOS' da planilha vivo. So P e Q sao conhecidas (por outras skills). O restante deve ser confirmado lendo a linha de cabecalho NA PRIMEIRA EXECUCAO e aprovado pelo Sergio antes de gravar aqui. Nao adivinhar coluna.",
+  "arquivo": "~/SERVER/#_controle corretora/Renovacoes <ANO>/<ANO> Renovaçoes.xlsx",
+  "aba": "SAUDE - ATIVOS",
+  "colunas": {
+    "nome_titular": null,
+    "email_cliente": null,
+    "seguradora": null,
+    "inicio_apolice": null,
+    "data_vencimento": null,
+    "qtd_pessoas": null,
+    "limite_anual": null,
+    "franquia": null,
+    "email_marcado_P": "P",
+    "status_pagamento_Q": "Q"
+  },
+  "fonte_reembolsos": {
+    "_leia": "Valores apresentado/devolvido/em analise e no. de atendimentos do ano de apolice. Fonte provavel: app Claims (NAS). NAO CONFIRMADO. Enquanto null, todo cliente recebe a versao sem_reembolso e o relatorio avisa.",
+    "onde": null
+  }
+}
