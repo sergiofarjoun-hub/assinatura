@@ -214,7 +214,7 @@ def render(d, base, aviso_exemplo):
 <td align="center" style="background:#ffffff;padding:20px;">
 <div style="font-size:17px;color:#0b1424;padding-bottom:6px;">Quer adiantar a sua renovação?</div>
 <div style="font-size:13px;line-height:1.5;color:#4b5b75;">É só falar. Se mudou de endereço, entrou alguém na família ou trocou de cartão, aproveite para nos avisar.</div>
-<a href="{esc(d.get('link_cta') or 'mailto:sergio@hamsa.group?subject=Quero%20adiantar%20minha%20renova%C3%A7%C3%A3o')}" style="display:inline-block;background:#d4b16d;color:#0b1424;text-decoration:none;font-weight:bold;font-size:14px;padding:12px 24px;border-radius:6px;margin-top:14px;">Adiantar minha renovação</a></td></tr></table></td></tr>
+<a href="{esc(d.get('link_cta') or 'mailto:concierge@chamsa.com.br?subject=Quero%20adiantar%20minha%20renova%C3%A7%C3%A3o')}" style="display:inline-block;background:#d4b16d;color:#0b1424;text-decoration:none;font-weight:bold;font-size:14px;padding:12px 24px;border-radius:6px;margin-top:14px;">Adiantar minha renovação</a></td></tr></table></td></tr>
 <tr><td align="center" style="background:#06101d;color:#7d8ca6;font-size:11px;line-height:1.6;padding:18px;">Hamsa Group · Seguros de saúde internacional<br>Você recebe este e-mail por ser cliente Hamsa. Para não receber mais, responda “sair”.</td></tr>
 </table></td></tr></table></body></html>'''
 

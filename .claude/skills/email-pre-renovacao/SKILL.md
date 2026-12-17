@@ -34,7 +34,10 @@ ritual do Sergio para tarefas com mutação:
 7. **Nunca escrever no NAS nem na planilha** (leitura apenas). Marcar coluna P
    é outra skill (`marcar-email-drafts`) com autorização própria.
 8. **Imports só adicionam**; nunca sobrescrever dado existente.
-9. Falar com o Sergio em português, "você". Sem palavrão.
+9. **Remetente dos e-mails aos clientes: `concierge@chamsa.com.br`** (e Reply-To
+   o mesmo; o botão do e-mail abre uma mensagem para esse endereço). O
+   relatório e o resumo vão para `sergio@hamsa.group`, não para clientes.
+10. Falar com o Sergio em português, "você". Sem palavrão.
 
 ## 1. O que o e-mail é (e o que NÃO é)
 
@@ -71,6 +74,7 @@ ritual do Sergio para tarefas com mutação:
 | Mapeamento de colunas confirmado | `references/mapeamento-planilha.json` | 1ª execução: ler o **cabeçalho** da aba `SAUDE - ATIVOS`, propor o mapeamento ao Sergio, esperar OK, então gravar. Não adivinhar coluna |
 | Regras por seguradora verificadas | `references/regras-seguradoras.json` | Campo `null` = bolinha omitida. Nunca preencher de memória |
 | URL pública das imagens (https) | parâmetro `--base-url` | Sem ela o e-mail sai com imagem quebrada. **Parar e perguntar onde hospedar** `assets/` (hoje não definido) |
+| Remetente `concierge@chamsa.com.br` disponível no Gmail conectado (alias "Enviar como" ou conta própria) | Gmail do Sergio, Configurações > Contas | Criar 1 rascunho-teste e conferir o campo De. Se sair de outro endereço, **parar e avisar**: não enviar a cliente por outro remetente |
 | Gmail com rascunho HTML | `mcp__Gmail__create_draft` | Criar 1 rascunho-teste só para o Sergio e confirmar que o HTML renderiza antes de qualquer lote |
 
 ### Passo 1 — Selecionar candidatos (somente leitura)
@@ -114,7 +118,7 @@ python3 -I scripts/render_email.py dados_cliente.json \
   bolinhas do plano com dado confiável (nesse caso: revisão manual).
 - A saída JSON informa `versao`, `assunto`, bolinhas omitidas e avisos.
 - Criar **um rascunho por cliente** com `mcp__Gmail__create_draft`
-  (destinatário = e-mail do cliente, assunto = o do script, corpo = HTML).
+  (De = `concierge@chamsa.com.br`, destinatário = e-mail do cliente, assunto = o do script, corpo = HTML).
   **Não usar** `send_message`/`reply`/`forward` nesta fase.
 - Gerar também a prévia (`--preview`) e, se ajudar, um PNG, para o Sergio
   olhar o visual.
