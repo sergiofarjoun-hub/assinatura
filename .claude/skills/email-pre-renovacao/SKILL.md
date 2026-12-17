@@ -83,7 +83,16 @@ Na aba `SAUDE - ATIVOS`, cliente entra se **todas** forem verdade:
 
 - `data_vencimento − hoje` está em **30 dias** (rotina diária) — ou entre 25 e
   30 dias, como recuperação de dia perdido, **se ainda não foi processado**;
-- apólice ativa e pagamento regular (coluna Q ≠ pendente/cancelada);
+- apólice ativa e **pagamento regular segundo o portal da seguradora**. Esta
+  skill **não consulta portais** (login é manual: 2FA/captcha, nunca
+  automatizar). A fonte é a coluna Q, que a skill `validar-pagamentos`
+  preenche a partir dos portais. Antes do dry-run, confirmar com o Sergio
+  que `validar-pagamentos` rodou **recentemente** (se a planilha não
+  registra a data da última validação, perguntar). Valores da Q: usar
+  exatamente os que `validar-pagamentos` grava, sem reinterpretar. Cliente
+  com pagamento pendente/divergente **não recebe este e-mail** (não faz
+  sentido "viajar tranquilo" com apólice em risco): vai para o relatório como
+  "pagamento a resolver";
 - e-mail do cliente preenchido e válido;
 - **não houve envio anterior** para este ciclo: buscar no Gmail
   (`search_threads`) pelo marcador `Hamsa/Pre-renovacao-D30` + destinatário +
