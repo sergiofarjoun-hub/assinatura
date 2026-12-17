@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TEMPLATE — Seu plano em 2026</title>
+<style>
+  body{margin:0;background:#e9edf3;font-family:Helvetica,Arial,sans-serif;color:#1f2f4a}
+  .wrap{max-width:600px;margin:24px auto;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 2px 12px rgba(11,20,36,.15)}
+  .tag{background:#fff3cd;color:#7a5b00;font-size:12px;text-align:center;padding:6px}
+  .hero{background:#0b1424;text-align:center;padding:28px 24px 32px}
+  .hero img{width:150px}
+  .hero h1{color:#fff;font-weight:400;font-size:26px;margin:18px 0 6px}
+  .hero p{color:#9fb0c8;font-size:14px;margin:0}
+  .gold{color:#d4b16d}
+  .rule{width:48px;height:2px;background:#d4b16d;margin:14px auto 0}
+  .sec{padding:26px 28px 6px}
+  .sec h2{font-size:17px;margin:0 0 4px;color:#0b1424}
+  .sec .sub{font-size:13px;color:#6b7a93;margin:0 0 14px}
+  .card{border:1px solid #e1e6ee;border-radius:8px;padding:16px 18px;background:#f7f9fc}
+  .grid{display:flex;gap:12px}
+  .grid>div{flex:1;text-align:center}
+  .big{font-size:16px;font-weight:700;color:#0b1424}
+  .lbl{font-size:12px;color:#6b7a93;margin-top:2px}
+  .alert{background:#0b1424;color:#fff;border-radius:8px;padding:18px 20px;display:flex;align-items:center;gap:16px}
+  .alert .days{font-size:20px;font-weight:700;color:#d4b16d;line-height:1}
+  .alert .days small{display:block;font-size:11px;font-weight:400;color:#9fb0c8;margin-top:4px}
+  .alert p{margin:0;font-size:14px;line-height:1.5}
+  .btn{display:inline-block;background:#d4b16d;color:#0b1424;text-decoration:none;font-weight:700;font-size:14px;padding:12px 22px;border-radius:6px;margin-top:12px}
+  .steps{list-style:none;margin:0;padding:0}
+  .steps li{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid #eef1f6;font-size:14px;line-height:1.45}
+  .steps li:last-child{border:0}
+  .n{flex:0 0 26px;height:26px;border-radius:50%;background:#0b1424;color:#d4b16d;font-size:13px;font-weight:700;text-align:center;line-height:26px}
+  .chk{list-style:none;margin:0;padding:0;font-size:14px}
+  .chk li{padding:8px 0 8px 28px;position:relative;border-bottom:1px solid #eef1f6}
+  .chk li:before{content:"☐";position:absolute;left:4px;color:#d4b16d;font-size:16px}
+  .cta{text-align:center;padding:28px;background:#f7f9fc;margin-top:22px}
+  .cta h3{margin:0 0 6px;color:#0b1424;font-size:18px}
+  .cta p{margin:0 0 4px;font-size:14px;color:#4b5b75}
+  .foot{background:#0b1424;color:#7d8ca6;font-size:11px;text-align:center;padding:18px;line-height:1.6}
+  .foot a{color:#9fb0c8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="tag">TEMPLATE — sem dados. Tudo entre {{chaves}} é preenchido por cliente</div>
+
+  <div class="hero">
+    <img src="logo-horizontal-oficial.png" alt="Hamsa">
+    <h1>Olá, <span class="gold">{{nome}}</span>. Seu plano em 2026.</h1>
+    <p>O que muda em janeiro e como usar bem o que você já paga</p>
+    <div class="rule"></div>
+  </div>
+
+  <!-- 1. Renovação personalizada -->
+  <div class="sec">
+    <h2>Sua renovação</h2>
+    <p class="sub">Só o que importa para você, nada genérico.</p>
+    <div class="alert">
+      <div class="days">{{dias}}<small>dias</small></div>
+      <p><b>Seu plano {{seguradora}} vence em {{data_vencimento}}.</b><br>
+      Já estamos comparando as opções de renovação para você e sua família ({{qtd_pessoas}} pessoas).</p>
+    </div>
+    <div class="card" style="margin-top:12px">
+      <div class="grid">
+        <div><div class="big">{{qtd_pessoas}}</div><div class="lbl">pessoas no plano</div></div>
+        <div><div class="big">{{limite_anual}}</div><div class="lbl">limite anual</div></div>
+        <div><div class="big">{{franquia}}</div><div class="lbl">franquia</div></div>
+      </div>
+    </div>
+    <div style="text-align:center"><a class="btn" href="#">Quero ver as opções de renovação</a></div>
+  </div>
+
+  <!-- 2. Como usar -->
+  <div class="sec" style="padding-top:30px">
+    <h2>Como usar seu plano, em 4 passos</h2>
+    <p class="sub">Salve este e-mail. Vai servir quando você precisar.</p>
+    <ul class="steps">
+      <li><span class="n">1</span><span><b>Consulta ou exame planejado?</b> Peça a pré-autorização antes. Escreva para a gente com {{prazo_preautorizacao}} de antecedência.</span></li>
+      <li><span class="n">2</span><span><b>Pagou do seu bolso?</b> Guarde a nota e o relatório médico. Envie para reembolso em até {{prazo_reembolso}}.</span></li>
+      <li><span class="n">3</span><span><b>Dúvida de saúde sem urgência?</b> {{regra_telemedicina}}</span></li>
+      <li><span class="n">4</span><span><b>Emergência?</b> Vá direto ao hospital e depois nos avise. Emergência 24h: {{telefone_emergencia}}.</span></li>
+    </ul>
+  </div>
+
+  <!-- 3. Checklist janeiro -->
+  <div class="sec" style="padding-top:30px">
+    <h2>Checklist de janeiro</h2>
+    <p class="sub">5 minutos agora evitam dor de cabeça depois.</p>
+    <ul class="chk">
+      <li>Sua <b>franquia zera</b> em {{data_reset_franquia}}. Bom momento para o check-up.</li>
+      <li>Mudou de endereço, telefone ou e-mail? Nos avise para atualizar na seguradora.</li>
+      <li>Alguém entrou ou saiu da família? Dependentes se ajustam na renovação.</li>
+      <li>Confira se o cartão de pagamento cadastrado não vence antes da renovação.</li>
+      <li>Tem receita de uso contínuo? Vamos organizar os documentos para o reembolso.</li>
+    </ul>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta">
+    <h3>Ficou com alguma dúvida?</h3>
+    <p>Responda este e-mail ou chame no WhatsApp.</p>
+    <a class="btn" href="#">Falar com a Hamsa</a>
+  </div>
+
+  <div class="foot">
+    Hamsa Group · Seguros de saúde internacional<br>
+    Você recebe este e-mail por ser cliente Hamsa. <a href="#">Cancelar recebimento</a>
+  </div>
+</div>
+</body>
+</html>
