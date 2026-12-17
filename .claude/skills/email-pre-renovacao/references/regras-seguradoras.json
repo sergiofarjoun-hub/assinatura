@@ -1,0 +1,12 @@
+{
+  "_leia": "NADA aqui foi verificado. Preencher a partir da apolice/material oficial de cada seguradora e anotar fonte e data. Campo null => a bolinha correspondente e OMITIDA do e-mail. Nunca preencher de memoria.",
+  "VUMI":            {"prazo_preautorizacao": null, "prazo_reembolso": null, "telemedicina": null, "telefone_emergencia": null, "fonte": null, "verificado_em": null},
+  "BCBS Global":     {"prazo_preautorizacao": null, "prazo_reembolso": null, "telemedicina": null, "telefone_emergencia": null, "fonte": null, "verificado_em": null},
+  "EVER":            {"prazo_preautorizacao": null, "prazo_reembolso": null, "telemedicina": null, "telefone_emergencia": null, "fonte": null, "verificado_em": null},
+  "RedBridge":       {"prazo_preautorizacao": null, "prazo_reembolso": null, "telemedicina": null, "telefone_emergencia": null, "fonte": null, "verificado_em": null},
+  "American Fidelity": {"prazo_preautorizacao": null, "prazo_reembolso": null, "telemedicina": null, "telefone_emergencia": null, "fonte": null, "verificado_em": null},
+  "isencao_franquia_hospitais": {
+    "_leia": "Beneficio informado pelo Sergio (isencao de franquia no Samaritano/Einstein). Varia por plano/seguradora: listar aqui SOMENTE as combinacoes confirmadas na apolice. Ex.: {\"VUMI\": [\"Samaritano\", \"Einstein\"]}. Vazio => o texto de isencao nao aparece.",
+    "por_seguradora": {}
+  }
+}
